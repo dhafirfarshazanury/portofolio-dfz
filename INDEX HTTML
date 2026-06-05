@@ -1,0 +1,201 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Dhafir Farsha Zanury</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#0f172a);
+    color:white;
+    overflow-x:hidden;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.4);
+    animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    color:#38bdf8;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-top:10px;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    background:#0ea5e9;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:30px;
+    color:#38bdf8;
+}
+
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:25px;
+    transition:0.4s;
+    box-shadow:0 4px 20px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin-bottom:8px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+    background:rgba(255,255,255,0.05);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Dhafir Farsha Zanury</h1>
+        <p>Student • Future Web Developer • Python Enthusiast</p>
+        <a href="#about" class="btn">Lihat Profil</a>
+    </div>
+</section>
+
+<section id="about" class="container">
+
+    <h2 class="section-title">Tentang Saya</h2>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>👤 Data Diri</h3>
+            <p><b>Nama Lengkap:</b><br>Dhafir Farsha Zanury</p>
+            <br>
+            <p><b>Umur:</b><br>16 Tahun</p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Pendidikan</h3>
+            <ul>
+                <li>Prestasi Prima</li>
+                <li>ICT Club</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>📧 Kontak</h3>
+            <p>dhafirfarsha@gmail.com</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container">
+
+    <h2 class="section-title">Pengalaman</h2>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>💻 Web Development</h3>
+            <p>Mengikuti pelatihan Web Dasar dan mempelajari HTML, CSS, serta JavaScript.</p>
+        </div>
+
+        <div class="card">
+            <h3>🐍 Python Project</h3>
+            <p>Mengerjakan proyek aplikasi Python sederhana untuk meningkatkan kemampuan pemrograman.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Dhafir Farsha Zanury | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
+```
